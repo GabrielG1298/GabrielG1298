@@ -1,16 +1,23 @@
-## Hi there 👋
+Olá, eu sou o Gabriel
+Sou estudante de GPSI com interesse em Programação. Estou a desenvolver competências em programação e tecnologia
 
-<!--
-**GabrielG1298/GabrielG1298** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+•Tecnologias
+Python
+HTML, CSS
+Git e GitHub
+•Projetos
+Sistema de Tarefas
+Aplicação em Python para organizar tarefas diárias.
 
-Here are some ideas to get you started:
+Site pessoal
+Site simples com Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+•Atualmente a aprender
+Python
+Desenvolvimento Web
+HTML e CSS
+•Objetivos
+Tornar-me programador
+Trabalhar na área de tecnologia
+Contato
+gabrielgofontes@gmail.com
